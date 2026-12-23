@@ -46,7 +46,6 @@
     <Compile Include="EmployeeDecorator.cs" />
     <Compile Include="Engineer.cs" />
     <Compile Include="Gazprombank.cs" />
-    <Compile Include="ILogic.cs" />
     <Compile Include="IntermediateEnglishSertificate.cs" />
     <Compile Include="Logic.cs" />
     <Compile Include="Manager.cs" />

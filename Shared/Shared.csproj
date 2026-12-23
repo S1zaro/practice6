@@ -45,6 +45,7 @@
     <Compile Include="EmployeeDTO.cs" />
     <Compile Include="EntityEventArgs.cs" />
     <Compile Include="IBankService.cs" />
+    <Compile Include="ILogic.cs" />
     <Compile Include="IView.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

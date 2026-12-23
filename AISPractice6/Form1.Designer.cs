@@ -108,7 +108,7 @@
             // 
             // AddEmployeeButton
             // 
-            this.AddEmployeeButton.Location = new System.Drawing.Point(28, 324);
+            this.AddEmployeeButton.Location = new System.Drawing.Point(22, 422);
             this.AddEmployeeButton.Name = "AddEmployeeButton";
             this.AddEmployeeButton.Size = new System.Drawing.Size(195, 106);
             this.AddEmployeeButton.TabIndex = 1;
@@ -281,9 +281,9 @@
             // ChangeInfoAcademicButton
             // 
             this.ChangeInfoAcademicButton.Enabled = false;
-            this.ChangeInfoAcademicButton.Location = new System.Drawing.Point(298, 588);
+            this.ChangeInfoAcademicButton.Location = new System.Drawing.Point(298, 583);
             this.ChangeInfoAcademicButton.Name = "ChangeInfoAcademicButton";
-            this.ChangeInfoAcademicButton.Size = new System.Drawing.Size(108, 45);
+            this.ChangeInfoAcademicButton.Size = new System.Drawing.Size(111, 50);
             this.ChangeInfoAcademicButton.TabIndex = 26;
             this.ChangeInfoAcademicButton.Text = "Добавить информацию";
             this.ChangeInfoAcademicButton.UseVisualStyleBackColor = true;
@@ -295,7 +295,7 @@
             this.ChangeInfoEnglishButton.Enabled = false;
             this.ChangeInfoEnglishButton.Location = new System.Drawing.Point(589, 521);
             this.ChangeInfoEnglishButton.Name = "ChangeInfoEnglishButton";
-            this.ChangeInfoEnglishButton.Size = new System.Drawing.Size(108, 45);
+            this.ChangeInfoEnglishButton.Size = new System.Drawing.Size(118, 62);
             this.ChangeInfoEnglishButton.TabIndex = 27;
             this.ChangeInfoEnglishButton.Text = "Добавить информацию";
             this.ChangeInfoEnglishButton.UseVisualStyleBackColor = true;
