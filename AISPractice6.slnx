@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AISPractice6/AISPractice6.csproj" Id="9c2099a2-119f-4e91-bf6b-005cc09ac995" />
+  <Project Path="Model/Model.csproj" Id="3314c0d7-a374-4242-9843-eee4fd5b100f" />
+  <Project Path="Presenter/Presenter.csproj" Id="81dd7b21-0c63-4763-b90d-0d4c1e3a867c" />
+  <Project Path="Shared/Shared.csproj" Id="282559b9-9f9a-48e8-8a59-0ecb283eadb9" />
+</Solution>
